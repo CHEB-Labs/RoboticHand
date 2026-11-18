@@ -2,9 +2,9 @@
 
 Servo servos[5];
 
-int pinosServos[] = {14, 27, 26, 25, 33};
+int pinosServos[] = {14, 27, 26, 32, 25};
 
-int botoes[]      = {15, 5, 18, 19, 2};
+int botoes[]      = {15, 5, 18, 21, 4};
 
 int num_servos = 5;
 
