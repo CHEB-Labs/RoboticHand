@@ -49,9 +49,9 @@ The project is being developed progressively, from the mechanical design and 3D 
 * [x] Electronic assembly
 * [x] ESP32 programming
 * [x] Movement testing
-* [ ] Final adjustments
+* [x] Final adjustments
 * [ ] Final documentation
-* [ ] Final demonstration
+* [x] Final demonstration
 
 ---
 
