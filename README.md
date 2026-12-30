@@ -422,6 +422,12 @@ The contributions listed above may be updated as the project progresses.
 
 ## License
 
-This project was developed for educational purposes.
+This project is licensed under the MIT License.
 
-Free to test
+You are free to study, test, modify, and replicate this project in your own repository, provided that the original copyright notice and license are preserved.
+
+Contributions and modifications are welcome, but the original repository remains maintained by its respective authors.
+
+See the [LICENSE](LICENSE) file for more information.
+
+Developed for educational purposes by CHEB-Labs.
